@@ -20,7 +20,7 @@ More detail:
 
 ## Requirements
 
-- dsh `^0.2.1-alpha.2 || ^0.2.2-0` with a dsh-yawn control plane, and Node.js `^22.19.0 || >=24.0.0` (from `engines` in `package.json`).
+- dsh `^0.2.2-rc.5 || ^0.2.3-alpha.3` with a dsh-yawn control plane, and Node.js `^22.19.0 || >=24.0.0` (from `engines` in `package.json`).
 - An octo-sts instance, reachable over https from the control plane. The default is `https://sts.h-cloud.io`; set `sts` for your own.
 - The octo-sts GitHub App installed on each owner (organization or user) with access to the target repositories.
 - A trust policy per owner that trusts the control plane's service account token. See [docs/trust-policies.md](docs/trust-policies.md).
